@@ -1,0 +1,1 @@
+A Microsoft criou uma equipe focada em super inteligência para diagnóstico médico. A proposta é usar modelos multimodais que cruzam imagens de exames, sinais vitais e prontuários eletrônicos. Esses modelos estimam a incerteza do diagnóstico, explicam os achados e conseguem aprender com poucos exemplos.
